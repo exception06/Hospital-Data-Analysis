@@ -47,10 +47,10 @@ The dataset contains historical records of:
 
 ##  Features
 
-* 📈 Visualization of death rates over time
-* 🔍 Comparison before and after handwashing
-* 🤖 Machine Learning prediction using Linear Regression
-* 🎛️ Interactive UI with Streamlit
+*  Visualization of death rates over time
+*  Comparison before and after handwashing
+*  Machine Learning prediction using Linear Regression
+*  Interactive UI with Streamlit
 
 ---
 
@@ -67,8 +67,6 @@ pip install streamlit pandas matplotlib scikit-learn
 ```bash
 streamlit run app.py
 ```
-
----
 
 ##  Application Preview
 
@@ -93,12 +91,6 @@ The Streamlit app allows users to:
 ##  Conclusion
 
 The analysis clearly shows that the introduction of handwashing significantly reduced death rates. This project highlights the importance of data-driven decision-making in healthcare.
-
----
-
-##  Repository Link
-
-(Add your GitHub repo link here)
 
 ---
 
